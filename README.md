@@ -1,5 +1,5 @@
 <p align="center">
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbnVmcTc0cW5pZG1pbTdpbGxqZ2FpNG10eDB1ZWR5NzQ4bnBieDVjZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/bGgsc5mWoryfgKBx1u/giphy.gif" width="240" alt="Profile GIF" />
   &emsp;&emsp;&emsp;&emsp;
-  <img src="assets/tired-engineering-student.png?v=2" width="320" alt="Warning: Tired Engineering Student" />
+  <img src="assets/warning-sign-centered.png" width="320" alt="Warning: Tired Engineering Student" />
 </p>
